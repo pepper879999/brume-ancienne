@@ -1,0 +1,158 @@
+CRÉDITS DES SPRITES
+
+Sprites partagés par Anarlaurendil (équipe Pokémon Sacred Phoenix) sur DeviantArt.
+Modifications : images recadrées, réduites, animées, parfois recolorées.
+Les versions modifiées de ces sprites restent sous la même licence que l'original.
+CC BY-SA 3.0 : http://creativecommons.org/licenses/by-sa/3.0/
+CC BY 3.0 : http://creativecommons.org/licenses/by/3.0/
+
+- Ragamuffin owerworld (female)
+  Anarlaurendil
+  CC BY 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-774656308
+- Old Ragamuffin (male) - owerworld
+  Anarlaurendil
+  CC BY 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-775453828
+- Augur Aedan - OW
+  Anarlaurendil
+  CC BY-SA 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-928446055
+- Augur Ambros - OW
+  Anarlaurendil
+  CC BY-SA 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-933150412
+- Augur Erwana - OW
+  Anarlaurendil
+  CC BY-SA 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-928179950
+- Augur Nenvel - OW
+  Anarlaurendil
+  CC BY-SA 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-930170895
+- Nemorios, the Curate of Darkrai - OW
+  Anarlaurendil
+  CC BY 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-800842278
+- Royal Guard of Arceus - Overworld
+  Anarlaurendil
+  CC BY 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-774907985
+- Bard and Bardess
+  Anarlaurendil
+  CC BY-SA 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-937889596
+- Mythical King Oromis - OW
+  Anarlaurendil
+  CC BY-SA 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-975834981
+- OW Draig and Drakaina
+  Anarlaurendil
+  CC BY-SA 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-1021643726
+- Paved stone path - Tileset
+  Anarlaurendil
+  CC BY 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-800379337
+- Pokemon tile - modern house to age-old cottage
+  Anarlaurendil
+  CC BY 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-763856421
+
+Pokémon est une marque de Nintendo, Game Freak et Creatures. Ce fangame gratuit n'a aucun lien avec eux.
+
+--- Deuxième lot ---
+CC BY-NC-SA 3.0 : http://creativecommons.org/licenses/by-nc-sa/3.0/ (pas d'usage commercial)
+- Clergy of Celebi
+  Anarlaurendil
+  CC BY-SA 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-908334576
+- Animated Water wheel
+  Anarlaurendil
+  CC BY-SA 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-855503596
+- Rocky spring (with water flow animated)
+  Anarlaurendil
+  CC BY-SA 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-1205716350
+- Medieval weaponry and prison tileset
+  Anarlaurendil ; bouclier rond : Dracoyan
+  CC BY-SA 3.0 - https://www.deviantart.com/anarlaurendil/art/sprite-1138360495
+
+--- Troisième lot ---
+CC BY 4.0 : https://creativecommons.org/licenses/by/4.0/
+- AxulArt's Basic Top-down interior 16x16 (intérieurs, image recadrée)
+  AxulArt
+  CC BY 4.0 - https://axulart.itch.io/axularts-basic-top-down-interior
+- 16-Char Sprite Collection (Modern Chibis, Asset Alliance)
+  finalbossblues (Jason)
+  Pack gratuit. L'auteur demande de ne pas redistribuer le pack lui-même : le télécharger sur
+  https://finalbossblues.itch.io/16-char-sprite-collection-modern-chibis-asset-alliance
+- Soundtrack Pokemon battle theme (musique de combat, compressée)
+  PanicAce!
+  Déclarée originale et d'usage gratuit - https://panicace.itch.io/soundtrack-pokemon-theme-battle
+
+--- Quatrième lot ---
+- Sinnoh Tiles (Outdoor) : sols, chemins, eau, arbres, bâtiments (recolorés selon les régions)
+  Kyledove (Kymotonian) et Speed (Speedialga), utilisation avec crédit
+  https://www.spriters-resource.com/custom_edited/pokemoncustoms/asset/24115/
+- Sinnoh Tiles (Indoor) : intérieurs du Centre, de la Boutique, des maisons et de l'Observatoire
+  Kyledove (Kymotonian), utilisation avec crédit (spriters-resource.com, Custom / Edited)
+- PokemonAssets : maisons, personnages, dresseurs (recadrés)
+  IcyEthics. Projets non commerciaux seulement ; les projets dérivés doivent rester
+  libres d'utilisation et d'adaptation.
+
+--- Cinquième lot ---
+- Zorua (100 % custom), réduit pour la marche
+  JoshR691, utilisation avec crédit (spriters-resource.com, Custom / Edited, Fifth Generation)
+- Item Icons (G/S/C, GBC-Style)
+  Auteur non indiqué sur la planche (spriters-resource.com, Custom / Edited, Miscellaneous)
+
+--- Sixième lot ---
+- 207 Pokémon, du n° 252 (Arcko) au n° 868 (Crèmy) : planches 100 % custom (première animation découpée, réduite pour la marche)
+  JoshR691, utilisation avec crédit (spriters-resource.com, Custom / Edited, Pokemon Customs)
+  Certaines planches portent la mention « Only for The Spriters Resource » : ne pas remettre les planches elles-mêmes en ligne ailleurs.
+--- Pokémon suiveurs ---
+- 211 Pokémon : huit planches fournies pour ce jeu, dont sept images générées avec Gemini (d'après leur nom de fichier). La vue de dos de Gruikui a été retouchée à partir de sa vue de face. Auteur non indiqué. Découpées, nettoyées et mises à la taille du Pokédex. Les sprites de combat de Jungko, Braségali et Laggron sont tirés de ces planches (réduits, version chromatique recolorée).
+--- Attaques et talents ---
+- Noms, chiffres et niveaux d'apprentissage des attaques, statistiques, talents et répartition des sexes : PokeAPI (https://pokeapi.co), licence BSD 3-Clause
+  Copyright (c) Paul Hallett and PokéAPI contributors. Pokémon et les noms d'attaques appartiennent à Nintendo, Game Freak et Creatures.
+--- Dixième lot ---
+- 338 Pokémon, n° 650 et plus : sprites de face, de dos et shiny dessinés par la communauté Smogon
+  X/Y Sprite Project : https://www.smogon.com/forums/threads/x-y-sprite-project.3486712/
+  Sun/Moon Sprite Project : https://www.smogon.com/forums/threads/sun-moon-sprite-project.3577711/
+  Smogon Sprite Project (8e et 9e générations) : https://www.smogon.com/forums/threads/smogon-sprite-project.3647722/
+  Usage non commercial avec crédit et lien. Ne pas redistribuer les sprites seuls. Auteurs de chaque Pokémon : AUTEURS_SMOGON.txt.
+  Les responsables demandent à être prévenus quand un projet utilise leurs sprites.
+--- Onzième lot ---
+- Makoto Yuki (Pokemon Gen 3-Style), personnage jouable : planche de MrHtuber, utilisation avec crédit (spriters-resource.com, Custom / Edited, Persona Customs)
+  Ne pas remettre la planche elle-même en ligne ailleurs. Le personnage appartient à Atlus.
+--- Douzième lot ---
+- 338 formes et Pokémon de plus (Méga, Primo, régions, motifs) : même projet, mêmes conditions que le dixième lot, auteurs dans AUTEURS_SMOGON.txt
+  Images reprises du dépôt PokeAPI/sprites. Les coupes de Couafarel, tirées des jeux officiels, n'ont pas été prises.
+--- Treizième lot : dresseurs, habitants, cris et musiques ---
+- 35 personnages (carte et portrait de combat) du projet libre Tuxemon, https://github.com/Tuxemon/Tuxemon (ATTRIBUTIONS.md) et https://wiki.tuxemon.org
+  Licences CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), CC BY-SA 3.0, CC BY ou CC0 selon l'auteur. Images réunies en deux planches ; les versions modifiées gardent la licence d'origine.
+  adventurer : Leo, tamashihoshi, Catch Challenger, Sanglorian
+  heroine : Leo
+  picnicker : Catch Challenger, Sanglorian
+  postboy : Catch Challenger, Sanglorian
+  tennis : Pboop, Sanglorian
+  florist : Sanglorian, Catch Challenger
+  ninja : Sanglorian, Superpowers Asset Packs
+  witch : Tuxemon (CC BY-SA 3.0), Sanglorian
+  soldier : Sanglorian, Catch Challenger
+  swimmer : Catch Challenger, Sanglorian
+  fisher : Sanglorian, Catch Challenger
+  beachcomber : Catch Challenger
+  captain : pixelartm, Sanglorian
+  cooldude : Sanglorian, Catch Challenger
+  barmaid : Superpowers Asset Packs, tamashihoshi, Catch Challenger, Sanglorian
+  ceo : Sanglorian, Catch Challenger
+  scientist : Catch Challenger, Sanglorian
+  firefighter : Chickenshowman, Sanglorian, Catch Challenger
+  goth : Catch Challenger, Sanglorian
+  miner : Catch Challenger, Sanglorian
+  overseer : tamashihoshi, Sanglorian, Catch Challenger
+  monk : Catch Challenger, Sanglorian
+  maniac : Catch Challenger
+  snugglepot : Sanglorian, pboop
+  fashionista : Catch Challenger
+  dragonrider : Catch Challenger, Sanglorian
+  magician : Catch Challenger, Sanglorian
+  knight : Svetlana Kushnariova, Sanglorian
+  warrior : Antifarea, isaiah658, AntumDeluge
+  rogue : tamashihoshi, Catch Challenger, Sanglorian
+  professor : Leo
+  catgirl : Pboop, Sanglorian, tamashihoshi
+  homemaker : Catch Challenger
+  granny : Pixel Scuba, Superpowers Asset Packs
+  assistant : Catch Challenger, Sanglorian
+- Cris des Pokémon : 88 bruits de rubberduck, "80 CC0 creature SFX" 1 et 2, CC0 (domaine public), assemblés et changés de hauteur par le jeu.
+  https://opengameart.org/content/80-cc0-creature-sfx - https://opengameart.org/content/80-cc0-creture-sfx-2
+- Musiques du dossier Sons\musiques : "JRPG Collection" et "JRPG Collection 2" par Yubatake, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), fichiers renommés.
+  https://opengameart.org/content/jrpg-collection - https://opengameart.org/content/jrpg-collection-2
